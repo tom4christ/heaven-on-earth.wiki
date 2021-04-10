@@ -1,0 +1,1 @@
+Heaven on Earth is possible. It all comes from the inside out. Your heart in God and God in your heart.
